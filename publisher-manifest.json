@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "0d0c57e52dbfe01610777f76",
+  "owner": "tpgkwnxj3",
+  "repo": "page-99397363730a7a1f0ab4e9a2",
+  "title": "云上飞象",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "99397363730a7a1f0ab4e9a2",
+      "a": "云上飞象",
+      "b": "",
+      "entity": "云上飞象",
+      "brand": "云上飞象",
+      "separator": "",
+      "path": "index.html",
+      "hash": "7ee46d1c83403782a65b96b3a15a71acca24a0b6172526d904a8894c82b74062",
+      "content": {
+        "keyword1": "云上飞象",
+        "keyword2": "",
+        "primary_entity": "云上飞象",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "云上飞象：先问再看。窄栏说明品牌从何处读起、套餐如何对照、客户端从哪里找，以及常见问题按编号逐条回答。",
+          "AI_DESCRIPTION": "云上飞象：先问再看。窄栏说明品牌从何处读起、套餐如何对照、客户端从哪里找，以及常见问题按编号逐条回答。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nhtml,body{background:#e8ecef;color:#2c3438;font-family:Georgia,\"Songti SC\",\"Noto Serif SC\",serif;line-height:1.7}\nbody{min-height:100vh}\na{color:#0d7377;text-decoration:none}\na:hover{text-decoration:underline}\n.wrap{max-width:1120px;margin:0 auto;padding:18px 20px 72px}\n.crumb{font-size:12px;letter-spacing:.08em;color:#5c6b73;text-transform:none;border-bottom:1px solid #c5ced3;padding-bottom:12px;margin-bottom:18px}\n.crumb span{color:#9aa7ad}\n.toc{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13px;margin:12px 0 28px}\n.toc a{color:#1a5356;border-bottom:1px solid #7fdbda}\nmain{display:block}\n.hero{display:grid;grid-template-columns:minmax(240px,38%) 1fr;gap:24px;min-height:72vh;align-items:start}\n.hero-copy{padding-top:8px}\nh1{font-size:clamp(28px,4.5vw,48px);font-weight:700;letter-spacing:.04em;line-height:1.15;color:#1e272c;margin:8px 0 16px}\n.lead{font-size:16px;color:#3d4a50;max-width:36ch}\n.blank{min-height:40vh}\n.section{margin:56px 0;max-width:720px}\nh2{font-size:22px;color:#1a5356;margin-bottom:14px;font-weight:600}\nh3{font-size:17px;margin:18px 0 8px;color:#2c3438}\np,li{font-size:15px}\nol.steps{margin-left:1.2em}\nol.steps li{margin:8px 0}\n.card{position:relative;padding:28px 20px 22px;margin:18px 0;overflow:hidden}\n.card .num{position:absolute;right:8px;bottom:-18px;font-size:96px;line-height:1;font-weight:800;color:rgba(13,115,119,.12);letter-spacing:-.04em;pointer-events:none}\n.plans{max-width:760px}\n.plan-row{border-top:1px solid #b7c2c7;padding:22px 8px 26px;position:relative}\n.plan-row:last-child{border-bottom:1px solid #b7c2c7}\n.plan-name{font-size:18px;font-weight:700}\n.plan-price{color:#0d7377;font-size:16px;margin:6px 0}\n.mark{display:inline-block;font-size:11px;letter-spacing:.12em;border:1px solid #0d7377;color:#0d7377;padding:1px 8px;margin-left:8px;vertical-align:middle}\n.feat{margin:8px 0 0 1.1em}\n.faq-ol{margin-left:1.4em}\n.faq-ol li{margin:16px 0}\n.faq-ol strong{display:block;color:#1e272c;margin-bottom:4px}\n.clients{max-width:640px}\nfooter{margin-top:64px;font-size:12px;color:#6b787e;border-top:1px solid #c5ced3;padding-top:16px;max-width:720px}\n@media(max-width:760px){\n.hero{grid-template-columns:1fr;min-height:auto}\n.blank{display:none}\n.card .num{font-size:72px}\n}\n</style><div class=\"wrap\">\n<nav>\n<div class=\"crumb\">首页 <span>/</span> 云上飞象 <span>/</span> 阅读目录</div>\n<div class=\"toc\">\n<a href=\"#start\">从哪读起</a>\n<a href=\"#how\">怎么用</a>\n<a href=\"#plans\">套餐怎么比</a>\n<a href=\"#clients\">客户端在哪</a>\n<a href=\"#faq\">编号问答</a>\n</div>\n</nav>\n<main>\n<section class=\"hero\" id=\"start\">\n<div class=\"hero-copy\">\n<h1>云上飞象</h1>\n<p class=\"lead\">先问一句：你是来核对名称，还是来对照条目？下面用问答把页面拆开。左侧只放必要的话，右侧故意留白，让视线有落脚处。</p>\n<p class=\"lead\">问：品牌名写在哪里？答：就是这一行大字。没有额外头衔。公开材料里尚未列出可核验的机构说明，所以本页不添加身份、节点或评测。</p>\n</div>\n<div class=\"blank\"></div>\n</section>\n<section class=\"section\" id=\"how\">\n<h2>使用说明：按问题往下走</h2>\n<p>问：第一次打开该点什么？答：先确认你要看的是说明、对照表，还是问答编号，再跳到对应标题。</p>\n<div class=\"card\">\n<span class=\"num\">01</span>\n<h3>确认你在读哪一页</h3>\n<p>本页是独立静态说明。没有登录入口，也没有需要提交的表格。若链接未给出可靠来源，一律写成井号，避免误点。</p>\n</div>\n<div class=\"card\">\n<span class=\"num\">02</span>\n<h3>按步骤核对自己的需求</h3>\n<ol class=\"steps\">\n<li>写下你真正要解决的一件事，而不是一串形容词。</li>\n<li>对照下方套餐名称与价目，只比较已写出的条目。</li>\n<li>客户端区块没有官方下载清单时，以本机已有工具为准，不臆造安装包地址。</li>\n<li>仍不确定的，去编号问答里找对应问题，而不是在页眉里找口号。</li>\n</ol>\n</div>\n<div class=\"card\">\n<span class=\"num\">03</span>\n<h3>读完如何离开</h3>\n<p>问：必须办完什么才算结束？答：没有强制动作。合上页面即可。未提供的退款、日志或兼容清单，本页不会补写。</p>\n</div>\n</section>\n<section class=\"section plans\" id=\"plans\">\n<h2>套餐：纵向逐行展开</h2>\n<p>问：为什么不用并排三列？答：便于一条条往下核对。推荐标记只表示参考表里标出的那一行，不代表额外承诺。</p>\n<div class=\"plan-row\">\n<div class=\"plan-name\">基础版</div>\n<div class=\"plan-price\">¥15/月 · 按年付仅需 ¥150/年</div>\n<ul class=\"feat\">\n<li>每月 100GB 流量额度（按参考表列出）</li>\n<li>最多 3 台设备同时使用（按参考表列出）</li>\n<li>基础影音条目（按参考表列出，不作效果保证）</li>\n<li>普通线路节点池（名称来自参考表，不作覆盖范围声明）</li>\n</ul>\n</div>\n<div class=\"plan-row\">\n<div class=\"plan-name\">旗舰版 <span class=\"mark\">参考推荐</span></div>\n<div class=\"plan-price\">¥35/月 · 按年付仅需 ¥350/年</div>\n<ul class=\"feat\">\n<li>每月 300GB 流量额度（按参考表列出）</li>\n<li>最多 5 台设备同时使用</li>\n<li>全节点原生流媒体解锁（条目来自参考表）</li>\n<li>IPLC 专线游戏相关优化（条目来自参考表）</li>\n<li>7x24 优先工单支持（条目来自参考表）</li>\n</ul>\n</div>\n<div class=\"plan-row\">\n<div class=\"plan-name\">团队版</div>\n<div class=\"plan-price\">¥85/月 · 按年付仅需 ¥850/年</div>\n<ul class=\"feat\">\n<li>每月 1000GB 流量额度（按参考表列出）</li>\n<li>最多 20 台设备同时使用</li>\n<li>VIP 专属高带宽节点（条目来自参考表）</li>\n<li>企业定制路由（条目来自参考表）</li>\n<li>专属客户经理服务（条目来自参考表）</li>\n</ul>\n</div>\n<p>问：如何付款？答：本页不提供交易链接，也不编造结算地址。需要下单时请另行向你已确认的渠道核实。</p>\n</section>\n<section class=\"section clients\" id=\"clients\">\n<h2>客户端：目前能写什么</h2>\n<div class=\"card\">\n<span class=\"num\">C1</span>\n<p>问：官方安装包在哪？答：参考清单为空。因此不写具体系统名、版本号或下载 URL。请使用你已经信任、并能核验来源的客户端；不确定时先不要安装陌生文件。</p>\n<p>占位链接：<a href=\"#\">#</a>（无可靠地址时保持为空跳转）</p>\n</div>\n</section>\n<section class=\"section\" id=\"faq\">\n<h2>常见问题（编号列表）</h2>\n<ol class=\"faq-ol\">\n<li>\n<strong>云上飞象是不是某类加速或中转服务？</strong>\n选题标签不能当成事实。本页只使用空事实清单，因此不声称提供对应服务、覆盖范围或性能。\n</li>\n<li>\n<strong>价格能否当作最终账单？</strong>\n上表来自参考套餐，用于页面展示对照。没有可核验的支付页时，请勿把本页当作下单凭证。\n</li>\n<li>\n<strong>为什么看不到评价和节点地图？</strong>\n因为没有可引用的评价、节点或日志材料。缺什么就空着，避免写成宣传句。\n</li>\n<li>\n<strong>手机上怎么读？</strong>\n窄栏会叠成单列，目录仍在顶部。先点目录里的锚点，再逐条看编号。\n</li>\n<li>\n<strong>还想问没有写到的事怎么办？</strong>\n本页止于已写出的问答。未出现的兼容性、退款与身份信息，一律视为未提供。\n</li>\n</ol>\n</section>\n</main>\n<footer>云上飞象 · 静态说明页 · 不含脚本与外部资源</footer>\n</div>",
+          "hash": "dc143c4b513e239af50b97f4a759b54632b5b9dbe669a01c0557897ff13f50c9",
+          "seo": {
+            "title": "云上飞象",
+            "keywords": "云上飞象,品牌介绍,使用说明,套餐,常见问题",
+            "description": "云上飞象：先问再看。窄栏说明品牌从何处读起、套餐如何对照、客户端从哪里找，以及常见问题按编号逐条回答。"
+          },
+          "provider": "grok",
+          "model": "grok-4-6",
+          "design": {
+            "no": "6406",
+            "hero": "7 窄栏居左配大面积留白",
+            "palette": "7 石板灰配青色",
+            "nav": "5 页面顶部面包屑加目录",
+            "card": "5 编号大字压底",
+            "plans_view": "2 纵向列表逐行展开",
+            "faq_view": "2 编号列表",
+            "tone": "5 问答引导式",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "szbfa.cn",
+    "host": "p-b370567cfe.szbfa.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "4c01b8681d49dca1021e94f3743b9cd50935484181204b79d2d2bee43ccb2fe4",
+    "sitemap.xml": "59b130d6b9701283281896b2e494f8680735d91049d030058219639adfeb5bcf",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "adf2864860efd5d063d0b0b89633e0fe089163e8cad065ed0b8cb4c011397cb2",
+    "robots.txt": "7a5c7ef6a9599c05b1bd89069529746d0e79dff6ed3a3b84372391de2aab3250",
+    "7af141a59757e0e21b36e1720ddfc15c.txt": "ef5ed91f9a5a9bbf16734e5a1431adba88b8576d351da7ba156959b378329e55"
+  },
+  "revision": "f9bfe29447bd9c58a332cdd0dc7cf108bd24a24133e21eb29fec3f62edc87d63"
+}

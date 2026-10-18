@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-b370567cfe.szbfa.cn/sitemap.xml
